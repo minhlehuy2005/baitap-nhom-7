@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tính tích</title>
+  </head>
+  <body style="font-family: arial; background-color: lavender">
+    <h2>Bạn hãy nhập vào số lượng và giá:</h2>
+
+    Số lượng:
+    <input name="SoLuong" />
+
+    <br /><br />
+
+    Đơn giá:
+    <input
+      name="DonGia"
+      onkeyup="
+        document.getElementsByName('ThanhTien')[0].value =
+          parseFloat(document.getElementsByName('SoLuong')[0].value || 0) *
+          parseFloat(document.getElementsByName('DonGia')[0].value || 0)
+      "
+    />
+
+    <br /><br />
+
+    Thành tiền:
+    <input name="ThanhTien" /> USD
+  </body>
+</html>

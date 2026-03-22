@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tính Tổng</title>
+  </head>
+  <body>
+    <h2>Nhập số để tính tổng</h2>
+
+    <input type="text" name="SoHang1" /> +
+    <input type="text" name="SoHang2" /> =
+    <input type="text" name="KetQua" readonly />
+
+    <br /><br />
+
+    <input type="button" value="Tính tổng" onclick="tinhTong()" />
+
+    <script>
+      function tinhTong() {
+        var a = parseFloat(document.getElementsByName("SoHang1")[0].value);
+        var b = parseFloat(document.getElementsByName("SoHang2")[0].value);
+
+        if (isNaN(a) || isNaN(b)) {
+          alert("Nhập số hợp lệ!");
+          return;
+        }
+
+        document.getElementsByName("KetQua")[0].value = a + b;
+      }
+    </script>
+  </body>
+</html>
